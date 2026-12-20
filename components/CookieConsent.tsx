@@ -150,7 +150,7 @@ export function CookieConsent() {
             initial={{ y: 40, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             exit={{ y: 40, opacity: 0 }}
-            transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] as const }}
             className="fixed inset-x-3 bottom-[4.75rem] z-[65] sm:inset-x-auto sm:left-6 sm:max-w-md lg:bottom-32"
           >
             <div className="glass rounded-none p-5 shadow-2xl shadow-black/70 sm:p-6">

@@ -22,7 +22,7 @@ export function LogoMark({ className, animated = false }: { className?: string; 
             fill="#ecebe6"
             initial={{ height: 0, y: 28 }}
             animate={{ height: h, y: 28 - h }}
-            transition={{ duration: 0.8, delay: 0.2 + i * 0.12, ease: [0.65, 0, 0.35, 1] }}
+            transition={{ duration: 0.8, delay: 0.2 + i * 0.12, ease: [0.65, 0, 0.35, 1] as const }}
           />
         ) : (
           <rect key={i} x={6 + i * 5.4} y={28 - h} width="3.6" height={h} fill="#ecebe6" />

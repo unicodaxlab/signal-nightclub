@@ -50,7 +50,7 @@ function Hero({ event, past }: { event: ClubEvent; past: boolean }) {
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, ease: [0.65, 0, 0.35, 1] }}
+          transition={{ duration: 0.7, ease: [0.65, 0, 0.35, 1] as const }}
           className="px-4 pt-8 pb-10 sm:px-6 lg:col-span-8 lg:border-r lg:border-fg"
         >
           <p className="font-display text-[clamp(5rem,16vw,13rem)] leading-[0.8] text-klein tabular-nums">

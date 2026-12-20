@@ -235,7 +235,7 @@ export function Navbar() {
             initial={{ clipPath: "inset(100% 0 0 0)" }}
             animate={{ clipPath: "inset(0% 0 0 0)" }}
             exit={{ clipPath: "inset(100% 0 0 0)" }}
-            transition={{ duration: 0.5, ease: [0.65, 0, 0.35, 1] }}
+            transition={{ duration: 0.5, ease: [0.65, 0, 0.35, 1] as const }}
           >
             <nav aria-label="Mobile" className="flex flex-1 flex-col px-5 py-6">
               <ul>

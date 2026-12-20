@@ -222,7 +222,7 @@ export function TicketSelector({ event }: { event: ClubEvent }) {
             <motion.div
               key="stub"
               exit={{ y: 60, rotate: -6, opacity: 0 }}
-              transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+              transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] as const }}
               className="rounded-none border border-t-0 border-klein/25 bg-stone p-6"
             >
               <div className="flex items-center justify-between gap-4">
@@ -254,7 +254,7 @@ export function TicketSelector({ event }: { event: ClubEvent }) {
             initial={{ y: 100 }}
             animate={{ y: 0 }}
             exit={{ y: 100 }}
-            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] as const }}
             className="fixed inset-x-0 bottom-16 z-40 border-y border-fg bg-paper/90 p-3 backdrop-blur-xl lg:hidden"
           >
             <div className="mx-auto flex max-w-xl items-center justify-between gap-3 px-2">
